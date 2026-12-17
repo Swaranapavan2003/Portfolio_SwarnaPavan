@@ -5,7 +5,7 @@ import { SectionHeading } from './SectionHeading';
 
 export function Certifications() {
   return (
-    <section id="certifications" className="relative bg-[#FFFDF7] py-8 sm:py-10 lg:py-12">
+    <section id="certifications" className="relative bg-white py-8 sm:py-10 lg:py-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Certifications"

@@ -25,8 +25,14 @@ export function Hero({
   return (
     <section
       id="home"
-      className="relative flex items-center overflow-hidden bg-[#FFFDF7] pb-10 pt-24 sm:pb-12 sm:pt-28 lg:pb-14 lg:pt-28"
+      className="relative flex items-center overflow-hidden bg-white pb-10 pt-24 sm:pb-12 sm:pt-28 lg:pb-14 lg:pt-28"
     >
+      {/* Subtle Light Top Accent Wash */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-[#F4F7FB] via-[#F4F7FB]/50 to-transparent"
+      />
+
       <div className="relative mx-auto grid w-full max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
         {/* Left Column */}
         <motion.div
