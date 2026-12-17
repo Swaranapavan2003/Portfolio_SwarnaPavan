@@ -55,7 +55,7 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 border-b bg-white/90 backdrop-blur-md transition-all duration-300 ${
+      className={`fixed inset-x-0 top-0 z-50 border-b bg-[#FFFDF7]/92 backdrop-blur-md transition-all duration-300 ${
         scrolled
           ? 'border-[#D7E0EB] shadow-[0_6px_24px_-12px_rgba(23,43,77,0.14)]'
           : 'border-[#D7E0EB]/70'
@@ -124,7 +124,7 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-[#D7E0EB] bg-white/95 backdrop-blur-md lg:hidden">
+        <div className="border-t border-[#D7E0EB] bg-[#FFFDF7]/95 backdrop-blur-md lg:hidden">
           <nav
             className="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4 sm:px-6"
             aria-label="Mobile Navigation"

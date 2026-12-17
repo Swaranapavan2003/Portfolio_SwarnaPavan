@@ -18,7 +18,7 @@ export function App() {
   const [resumeModalOpen, setResumeModalOpen] = useState(false);
 
   return (
-    <div className="relative min-h-screen overflow-x-hidden bg-white text-[#526174]">
+    <div className="relative min-h-screen overflow-x-hidden bg-[#FFFDF7] text-[#526174]">
       <Navbar />
       <main>
         <Hero
